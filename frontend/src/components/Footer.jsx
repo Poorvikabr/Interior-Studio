@@ -35,8 +35,15 @@ const Footer = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Company Info */}
           <div className="space-y-6">
-            <div className="text-3xl font-serif font-bold text-[#C9A961]">
-              MG Innovators
+            <div className="flex items-center space-x-3">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_mgdesign/artifacts/ewpr17mj_MG%20%281%29.png" 
+                alt="MG Innovators Logo" 
+                className="h-12 w-12 object-contain"
+              />
+              <div className="text-3xl font-serif font-bold text-[#C9A961]">
+                MG Innovators
+              </div>
             </div>
             <p className="text-gray-400 leading-relaxed">
               Transforming spaces into extraordinary experiences with innovative design and superior construction since 2016.
