@@ -73,13 +73,13 @@ const AboutSection = () => {
                 key={index}
                 className="group bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 max-w-2xl w-full"
               >
-                <div className="relative overflow-hidden">
+                <div className="relative overflow-hidden bg-gradient-to-br from-gray-50 to-gray-100">
                   <img
                     src={director.image}
                     alt={director.name}
                     className="w-full h-auto object-contain group-hover:scale-105 transition-transform duration-700"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#6B1D3A]/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#6B1D3A]/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                 </div>
                 <div className="p-8">
                   <div className="border-l-4 border-[#C9A961] pl-4 mb-4">
