@@ -67,11 +67,11 @@ const AboutSection = () => {
           <h3 className="text-3xl font-serif font-bold text-center text-gray-900 mb-12">
             Meet Our <span className="text-[#C9A961]">Leadership</span>
           </h3>
-          <div className="grid md:grid-cols-2 gap-12">
+          <div className="flex justify-center">
             {directors.map((director, index) => (
               <div
                 key={index}
-                className="group bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2"
+                className="group bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 max-w-2xl w-full"
               >
                 <div className="relative h-80 overflow-hidden">
                   <img
