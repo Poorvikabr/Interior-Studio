@@ -31,7 +31,12 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <div className="flex items-center space-x-2">
+          <div className="flex items-center space-x-3">
+            <img 
+              src="https://customer-assets.emergentagent.com/job_mgdesign/artifacts/ewpr17mj_MG%20%281%29.png" 
+              alt="MG Innovators Logo" 
+              className="h-12 w-12 md:h-14 md:w-14 object-contain"
+            />
             <div className="text-2xl md:text-3xl font-serif font-bold text-[#C9A961]">
               MG Innovators
             </div>
