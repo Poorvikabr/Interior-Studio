@@ -4,16 +4,10 @@ import { Award, Users, Lightbulb, Target } from 'lucide-react';
 const AboutSection = () => {
   const directors = [
     {
-      name: 'Rajesh Kumar',
-      role: 'Founder & CEO',
-      image: 'https://images.unsplash.com/photo-1581065178047-8ee15951ede6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBidXNpbmVzcyUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MjkxODY5Mnww&ixlib=rb-4.1.0&q=85',
-      description: 'With over 15 years of experience in interior design and construction, Rajesh leads MG Innovators with a vision to create spaces that inspire and transform lives. His expertise in design-build methodology and sustainable construction has been instrumental in establishing the company as a trusted name in the industry.'
-    },
-    {
-      name: 'Priya Sharma',
-      role: 'Director of Design',
-      image: 'https://images.unsplash.com/photo-1758518727888-ffa196002e59?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBidXNpbmVzcyUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MjkxODY5Mnww&ixlib=rb-4.1.0&q=85',
-      description: 'Priya brings a unique blend of creativity and technical precision to every project. Her innovative approach to interior design and her commitment to excellence have earned MG Innovators numerous accolades. She specializes in creating functional yet aesthetic spaces that reflect the personality of their occupants.'
+      name: 'Poorvika Gowda',
+      role: 'Director',
+      image: 'https://customer-assets.emergentagent.com/job_mgdesign/artifacts/8zai01px_WhatsApp%20Image%202025-09-13%20at%2015.33.15_de52a0ab.jpg',
+      description: 'With a passion for creating innovative and inspiring spaces, Poorvika Gowda leads MG Innovators with a vision to transform dreams into reality. Her expertise in both interior design and construction management has been instrumental in establishing the company as a trusted name in the industry, delivering exceptional results across residential and commercial projects.'
     }
   ];
 
