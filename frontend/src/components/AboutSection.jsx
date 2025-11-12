@@ -6,7 +6,7 @@ const AboutSection = () => {
     {
       name: 'Poorvika Gowda',
       role: 'Director',
-      image: 'https://customer-assets.emergentagent.com/job_mgdesign/artifacts/1nyr9bbo_image.png',
+      image: 'https://customer-assets.emergentagent.com/job_mgdesign/artifacts/t2hmzpid_image.png',
       description: 'With a passion for creating innovative and inspiring spaces, Poorvika Gowda leads MG Innovators with a vision to transform dreams into reality. Her expertise in both interior design and construction management has been instrumental in establishing the company as a trusted name in the industry, delivering exceptional results across residential and commercial projects.'
     }
   ];
