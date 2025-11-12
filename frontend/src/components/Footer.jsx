@@ -37,9 +37,10 @@ const Footer = () => {
           <div className="space-y-6">
             <div className="flex items-center">
               <img 
-                src="https://customer-assets.emergentagent.com/job_mgdesign/artifacts/c0j26n1c_image.png" 
+                src="https://customer-assets.emergentagent.com/job_mgdesign/artifacts/uct1danx_MG%20%281%29.png" 
                 alt="MG Innovators" 
                 className="h-16 w-auto object-contain"
+                style={{ mixBlendMode: 'normal', backgroundColor: 'transparent' }}
               />
             </div>
             <p className="text-gray-400 leading-relaxed">
